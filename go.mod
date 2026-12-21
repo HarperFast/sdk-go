@@ -2,7 +2,7 @@ module github.com/HarperFast/sdk-go
 
 go 1.24.0
 
-toolchain go1.25.6
+toolchain go1.27.5
 
 require (
 	github.com/go-resty/resty/v2 v2.17.1
